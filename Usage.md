@@ -21,7 +21,13 @@ S3 path of source file without bucket
 
 ### overwrite
 If overwrite parameter set True, Altar will replace original file with optimized version. It's recommended to set Backup True when overwrite is active.
+Default: False
 
 ### backup
 If set true, Altar will copy original file to destination path**/backup/**
+Default: True
 
+### target_quality 
+Target quality setting for jpeg lossy compression.
+Range: 1-100 
+Default: 80
