@@ -31,3 +31,7 @@ Default: True
 Target quality setting for jpeg lossy compression.
 Range: 1-100 
 Default: 80
+
+### header
+Http headers for target file. Source file's http headers will be kept if this parameter is not set by user
+Default: Original file's headers
